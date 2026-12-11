@@ -1,0 +1,48 @@
+{
+ "sequence": "NORM0166_0s",
+ "image_size_wh": [640, 360],
+ "target": "the single thick algae-covered pipe (bright top + darker algae flank); the dark band to its right is its shadow on the seabed, not part of the pipe",
+ "convention": "Pixel coordinates (x right, y down) in the 640x360 frame. 'left_edge' and 'right_edge' are the two visible outer contours of the target pipe, 'axis' is the centre line between them; each is two points [[x_top, y_top], [x_bottom, y_bottom]] on that line (p1 = end nearer the image top). heading_deg = angle of the axis from the image vertical, atan2(x_top - x_bottom, y_bottom - y_top) in degrees, positive when the pipe leans to the right going up the image. offset_px = signed horizontal distance of the axis from the image centre (x = 320) at the image centre row y = 180, positive = pipe to the right. width_px = perpendicular distance between the edges at y = 180. Hand-placed on contrast-stretched 2x views with a 20 px grid; expect about +-3 px / +-2 deg (NORM0158_18s: +-6 px).",
+ "labels": {
+  "frame_000.jpg": {
+   "axis": [[202.3, 40.0], [366.8, 340.0]],
+   "left_edge": [[166.1, 40.0], [289.4, 340.0]],
+   "right_edge": [[238.5, 40.0], [444.1, 340.0]],
+   "heading_deg": -28.7,
+   "offset_px": -40.9,
+   "width_px": 97.2
+  },
+  "frame_005.jpg": {
+   "axis": [[103.1, 120.0], [159.4, 340.0]],
+   "left_edge": [[76.0, 120.0], [109.7, 340.0]],
+   "right_edge": [[130.2, 120.0], [209.2, 340.0]],
+   "heading_deg": -14.4,
+   "offset_px": -201.5,
+   "width_px": 64.5
+  },
+  "frame_010.jpg": {
+   "axis": [[238.4, 40.0], [269.6, 340.0]],
+   "left_edge": [[203.8, 40.0], [206.1, 340.0]],
+   "right_edge": [[272.9, 40.0], [333.0, 340.0]],
+   "heading_deg": -5.9,
+   "offset_px": -67.0,
+   "width_px": 95.6
+  },
+  "frame_015.jpg": {
+   "axis": [[216.6, 40.0], [237.0, 340.0]],
+   "left_edge": [[176.6, 40.0], [174.6, 340.0]],
+   "right_edge": [[256.5, 40.0], [299.4, 340.0]],
+   "heading_deg": -3.9,
+   "offset_px": -93.9,
+   "width_px": 100.6
+  },
+  "frame_019.jpg": {
+   "axis": [[196.0, 40.0], [233.4, 340.0]],
+   "left_edge": [[146.4, 40.0], [177.6, 340.0]],
+   "right_edge": [[245.5, 40.0], [289.1, 340.0]],
+   "heading_deg": -7.1,
+   "offset_px": -106.5,
+   "width_px": 104.1
+  }
+ }
+}

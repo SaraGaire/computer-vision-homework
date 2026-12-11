@@ -1,0 +1,48 @@
+{
+ "sequence": "NORM0173_6s",
+ "image_size_wh": [640, 360],
+ "target": "the single thin algae-covered pipe; the dark band to its right is its shadow",
+ "convention": "Pixel coordinates (x right, y down) in the 640x360 frame. 'left_edge' and 'right_edge' are the two visible outer contours of the target pipe, 'axis' is the centre line between them; each is two points [[x_top, y_top], [x_bottom, y_bottom]] on that line (p1 = end nearer the image top). heading_deg = angle of the axis from the image vertical, atan2(x_top - x_bottom, y_bottom - y_top) in degrees, positive when the pipe leans to the right going up the image. offset_px = signed horizontal distance of the axis from the image centre (x = 320) at the image centre row y = 180, positive = pipe to the right. width_px = perpendicular distance between the edges at y = 180. Hand-placed on contrast-stretched 2x views with a 20 px grid; expect about +-3 px / +-2 deg (NORM0158_18s: +-6 px).",
+ "labels": {
+  "frame_000.jpg": {
+   "axis": [[311.4, 60.0], [347.2, 340.0]],
+   "left_edge": [[294.3, 60.0], [315.3, 340.0]],
+   "right_edge": [[328.4, 60.0], [379.2, 340.0]],
+   "heading_deg": -7.3,
+   "offset_px": 6.7,
+   "width_px": 46.5
+  },
+  "frame_005.jpg": {
+   "axis": [[315.0, 80.0], [339.9, 340.0]],
+   "left_edge": [[293.3, 80.0], [302.7, 340.0]],
+   "right_edge": [[336.7, 80.0], [377.1, 340.0]],
+   "heading_deg": -5.5,
+   "offset_px": 4.6,
+   "width_px": 55.1
+  },
+  "frame_010.jpg": {
+   "axis": [[279.4, 80.0], [328.5, 340.0]],
+   "left_edge": [[267.2, 80.0], [293.2, 340.0]],
+   "right_edge": [[291.5, 80.0], [363.8, 340.0]],
+   "heading_deg": -10.7,
+   "offset_px": -21.7,
+   "width_px": 41.4
+  },
+  "frame_015.jpg": {
+   "axis": [[263.4, 120.0], [313.0, 340.0]],
+   "left_edge": [[247.4, 120.0], [284.9, 340.0]],
+   "right_edge": [[279.5, 120.0], [341.2, 340.0]],
+   "heading_deg": -12.7,
+   "offset_px": -43.1,
+   "width_px": 37.8
+  },
+  "frame_019.jpg": {
+   "axis": [[303.8, 40.0], [347.0, 340.0]],
+   "left_edge": [[280.5, 40.0], [305.4, 340.0]],
+   "right_edge": [[327.0, 40.0], [388.5, 340.0]],
+   "heading_deg": -8.2,
+   "offset_px": 4.0,
+   "width_px": 62.9
+  }
+ }
+}

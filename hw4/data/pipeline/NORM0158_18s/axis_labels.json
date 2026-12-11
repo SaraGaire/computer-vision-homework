@@ -1,0 +1,48 @@
+{
+ "sequence": "NORM0158_18s",
+ "image_size_wh": [640, 360],
+ "target": "the thick pipe with algae collars (right-most of three parallel pipes); its left edge borders the dark shadow of the middle thin pipe. The two thin pipes to the left are parallel distractors and are NOT labelled. Edge uncertainty ~+-6 px.",
+ "convention": "Pixel coordinates (x right, y down) in the 640x360 frame. 'left_edge' and 'right_edge' are the two visible outer contours of the target pipe, 'axis' is the centre line between them; each is two points [[x_top, y_top], [x_bottom, y_bottom]] on that line (p1 = end nearer the image top). heading_deg = angle of the axis from the image vertical, atan2(x_top - x_bottom, y_bottom - y_top) in degrees, positive when the pipe leans to the right going up the image. offset_px = signed horizontal distance of the axis from the image centre (x = 320) at the image centre row y = 180, positive = pipe to the right. width_px = perpendicular distance between the edges at y = 180. Hand-placed on contrast-stretched 2x views with a 20 px grid; expect about +-3 px / +-2 deg (NORM0158_18s: +-6 px).",
+ "labels": {
+  "frame_000.jpg": {
+   "axis": [[432.8, 20.0], [467.0, 340.0]],
+   "left_edge": [[383.1, 20.0], [413.4, 340.0]],
+   "right_edge": [[482.4, 20.0], [520.7, 340.0]],
+   "heading_deg": -6.1,
+   "offset_px": 129.9,
+   "width_px": 102.7
+  },
+  "frame_005.jpg": {
+   "axis": [[443.0, 40.0], [465.7, 340.0]],
+   "left_edge": [[394.2, 40.0], [406.5, 340.0]],
+   "right_edge": [[491.8, 40.0], [524.9, 340.0]],
+   "heading_deg": -4.3,
+   "offset_px": 133.6,
+   "width_px": 107.0
+  },
+  "frame_010.jpg": {
+   "axis": [[395.0, 20.0], [469.2, 340.0]],
+   "left_edge": [[351.1, 20.0], [402.7, 340.0]],
+   "right_edge": [[438.9, 20.0], [535.8, 340.0]],
+   "heading_deg": -13.1,
+   "offset_px": 112.1,
+   "width_px": 107.6
+  },
+  "frame_015.jpg": {
+   "axis": [[379.2, 20.0], [461.7, 340.0]],
+   "left_edge": [[326.5, 20.0], [407.5, 340.0]],
+   "right_edge": [[431.9, 20.0], [515.9, 340.0]],
+   "heading_deg": -14.5,
+   "offset_px": 100.4,
+   "width_px": 103.5
+  },
+  "frame_019.jpg": {
+   "axis": [[354.1, 40.0], [438.1, 340.0]],
+   "left_edge": [[299.4, 40.0], [380.4, 340.0]],
+   "right_edge": [[408.8, 40.0], [495.8, 340.0]],
+   "heading_deg": -15.6,
+   "offset_px": 73.3,
+   "width_px": 108.0
+  }
+ }
+}
